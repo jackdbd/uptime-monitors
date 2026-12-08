@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.giacomodebidda.com.ico",
     "slug": "giacomo-debidda",
     "status": "up",
-    "uptime": "42.53%",
+    "uptime": "42.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.97%",
+    "uptimeYear": "59.28%",
     "time": 161,
-    "timeDay": 277,
-    "timeWeek": 196,
+    "timeDay": 168,
+    "timeWeek": 192,
     "timeMonth": 185,
     "timeYear": 163,
     "dailyMinutesDown": {
@@ -164,8 +164,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   }
 ]
